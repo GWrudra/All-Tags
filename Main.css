@@ -1,0 +1,45 @@
+body{
+    background-color:rgb(79, 84, 78);
+    background-image:url("image/wp9830069.png");
+    background-size:100%;
+    background-repeat: no-repeat;
+    background-position:0% 0%;
+    
+    background-attachment:fixed;
+}
+
+.box{
+  width: 600px;
+  height: 600px;
+  margin: 50px auto;
+  color:darkolivegreen;
+  background-color: rgba(0,0,0,.5);
+  border:5px dotted darkolivegreen;
+  background-origin: border-box;
+  background-clip: border-box;
+  padding: 40px;
+}
+
+.box img{
+  display: block;
+  margin: 0 auto;
+}
+
+h4 {
+  color: #e5e7eb;
+  background: rgba(0, 0, 0, 0.55);
+  border-left: 6px solid #7c3aed;
+  padding: 12px 20px;
+  font-size: 36px;
+  letter-spacing: 2px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+p{
+  font-size: 20px;
+  color:limegreen;
+}
+
+.anker a{
+  font-size: 20px;
+}
